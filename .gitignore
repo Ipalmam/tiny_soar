@@ -1,0 +1,24 @@
+# --- Python General ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Entornos Virtuales (si usaste venv) ---
+venv/
+.venv/
+env/
+
+# --- IDEs (Archivos de configuración de tu editor) ---
+.vscode/
+.idea/
+
+# --- Proyecto Tiny SOAR ---
+# Ignoramos la carpeta de salida completa para que el repo esté limpio
+out/
+
+# Ignoramos logs sueltos
+*.log
+
+# Si existen archivos temporales de sistema
+.DS_Store
+Thumbs.db
